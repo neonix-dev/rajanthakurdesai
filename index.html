@@ -147,10 +147,13 @@
     .research { max-width:680px; margin:0 auto 40px; padding-top:36px; border-top:1px solid #D4C9B8; }
     .research-label { font:12px 'JetBrains Mono',monospace; letter-spacing:2.5px; text-transform:uppercase; color:#A14E2E; margin-bottom:14px; }
     .research-intro { margin:0; text-wrap:pretty; }
+    .research-invite, .research-achievement { margin:14px 0 0; text-wrap:pretty; }
     .research-plate { margin:24px 0 0; padding:0 0 12px; }
     .research-engraving { display:flex; align-items:center; gap:16px; margin-bottom:22px; }
     .research-engraving::before { content:""; flex:1; height:1px; background:#D4C9B8; }
-    .research-engraving a { font:11px 'JetBrains Mono',monospace; letter-spacing:1px; white-space:nowrap; color:#6B5D4F; border:0; }
+    .research-engraving a { display:inline-flex; align-items:center; gap:7px; min-height:44px; font:12px 'JetBrains Mono',monospace; white-space:nowrap; color:#33291A; border:0; text-decoration:underline; text-underline-offset:3px; }
+    .research-engraving a:hover { color:#A14E2E; }
+    .research-engraving svg { width:19px; height:19px; flex:none; fill:currentColor; }
     .research-marks { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.22fr) minmax(0,1fr); grid-template-areas:"missing prism ekalavya" ". floppy ."; align-items:center; justify-items:center; column-gap:16px; row-gap:14px; padding:0 10px 20px; border-bottom:1px solid #D4C9B8; }
     .research-marks a { display:block; width:100%; border:0; color:inherit; text-decoration:none; }
     .research-marks svg { display:block; width:100%; height:auto; overflow:visible; filter:grayscale(1) sepia(.22); transition:filter .2s; }
@@ -174,16 +177,17 @@
   </style>
   <div class="research-label">Independent Research</div>
   <p class="research-intro">I gave an AI months of my work. Then, on my own research draft, it put someone else's name. It had the information. It didn't know me. I call that the Rapport Problem.</p>
-  <p class="research-intro" style="margin-top:14px">Try it. Tell an AI everything about you, then ask it to sign your work.</p>
+  <p class="research-achievement">The research has produced Intent Geometry, an operating system for AI agents called Oasis, and 28 apps built with Claude. It has reached physical hardware too: three hand-built Raspberry Pi devices.</p>
+  <p class="research-invite">Explore the research to find out. Download the repos and try it with your own AI. Click Floppy below, load the sample into your AI's memory, and see what happens.</p>
   <div class="research-plate">
     <div class="research-engraving">
-      <a href="https://github.com/neonix-dev">github.com/neonix-dev</a>
+      <a href="https://github.com/neonix-dev" aria-label="Explore the research on GitHub, neonix-dev"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.81.06 1.23.83 1.23.83.72 1.22 1.88.87 2.34.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.35-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.43 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.74.54 1.49v2.21c0 .21.14.45.55.38A8 8 0 0 0 8 0Z"/></svg><span>GitHub · neonix-dev</span></a>
     </div>
-    <div class="research-marks" role="group" aria-label="Research projects on GitHub">
+    <div class="research-marks" role="group" aria-label="Explore the Rapport Problem using the four research repositories">
       <a class="research-prism" href="https://github.com/neonix-dev/prism" aria-label="Prism on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128.811 126.556" aria-hidden="true"><image href="marks/prism-mark.svg" width="128.811" height="126.556"/></svg></a>
       <a class="research-missing" href="https://github.com/neonix-dev/themissinglayer" aria-label="The Missing Layer on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 153.928 173.136" aria-hidden="true"><image href="marks/the-missing-layer.svg" width="153.928" height="173.136"/></svg></a>
       <a class="research-ekalavya" href="https://github.com/neonix-dev/ekalavya" aria-label="Ekalavya Studio on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 141.08 160.329" aria-hidden="true"><image href="marks/ekalavya.svg" width="141.08" height="160.329"/></svg></a>
-      <a class="research-floppy" href="https://github.com/neonix-dev/floppy" aria-label="Floppy on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.826 172.54" aria-hidden="true"><image href="marks/floppy.svg" width="127.826" height="172.54"/></svg></a>
+      <a class="research-floppy" href="https://github.com/neonix-dev/floppy" aria-label="Find the sample Floppy on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.826 172.54" aria-hidden="true"><image href="marks/floppy.svg" width="127.826" height="172.54"/></svg></a>
     </div>
   </div>
   <p class="research-meta"><span>Personal work</span><span>Oct 2025 – present</span><span>Self-funded, full time</span><span>Published December 25, 2026</span></p>
