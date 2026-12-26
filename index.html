@@ -142,17 +142,52 @@
     </article>
   </section>
 
-  <section data-screen-label="Independent Research" style="max-width:680px; margin:0 auto 40px; padding-top:36px; border-top:1px solid #D4C9B8">
-    <div style="font-family:'JetBrains Mono', monospace; font-size:12px; letter-spacing:2.5px; text-transform:uppercase; color:#A14E2E; margin-bottom:14px">Independent Research</div>
-    <p style="margin:0; text-wrap:pretty">Every time you start with an AI, it knows nothing about you, and you explain it all again. I call that the Rapport Problem. I'm working on a way for it to start already knowing what matters.</p>
-    <div style="margin-top:14px; font-family:'JetBrains Mono', monospace; font-size:12.5px; color:#3E6B50; line-height:2">
-      <span style="white-space:nowrap">Personal work</span> <span style="color:#B9AC93; padding:0 5px">·</span> <span style="white-space:nowrap">Oct 2025 – present</span> <span style="color:#B9AC93; padding:0 5px">·</span> <span style="white-space:nowrap">Self-funded, full time</span> <span style="color:#B9AC93; padding:0 5px">·</span> <span style="white-space:nowrap">Published December 25, 2026</span>
+  <section data-screen-label="Independent Research" class="research">
+  <style>
+    .research { max-width:680px; margin:0 auto 40px; padding-top:36px; border-top:1px solid #D4C9B8; }
+    .research-label { font:12px 'JetBrains Mono',monospace; letter-spacing:2.5px; text-transform:uppercase; color:#A14E2E; margin-bottom:14px; }
+    .research-intro { margin:0; text-wrap:pretty; }
+    .research-plate { margin:24px 0 0; padding:0 0 12px; }
+    .research-engraving { display:flex; align-items:center; gap:16px; margin-bottom:22px; }
+    .research-engraving::before { content:""; flex:1; height:1px; background:#D4C9B8; }
+    .research-engraving a { font:11px 'JetBrains Mono',monospace; letter-spacing:1px; white-space:nowrap; color:#6B5D4F; border:0; }
+    .research-marks { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.22fr) minmax(0,1fr); grid-template-areas:"missing prism ekalavya" ". floppy ."; align-items:center; justify-items:center; column-gap:16px; row-gap:14px; padding:0 10px 20px; border-bottom:1px solid #D4C9B8; }
+    .research-marks a { display:block; width:100%; border:0; color:inherit; text-decoration:none; }
+    .research-marks svg { display:block; width:100%; height:auto; overflow:visible; filter:grayscale(1) sepia(.22); transition:filter .2s; }
+    .research-marks a:hover svg, .research-marks a:focus-visible svg { filter:none; }
+    .research a:focus-visible { outline:1px solid #A14E2E; outline-offset:5px; }
+    .research-missing { grid-area:missing; max-width:164px; }
+    .research-prism { grid-area:prism; max-width:210px; }
+    .research-ekalavya { grid-area:ekalavya; max-width:164px; }
+    .research-floppy { grid-area:floppy; max-width:153px; }
+    .research-meta { margin:0; font:11.5px/1.9 'JetBrains Mono',monospace; color:#3E6B50; }
+    .research-meta span { display:inline-block; }
+    .research-meta span:not(:last-child)::after { content:" · "; color:#B9AC93; white-space:pre; }
+    @media (max-width:480px) {
+      .research-marks { grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-areas:"prism prism" "missing ekalavya" "floppy floppy"; column-gap:18px; row-gap:23px; padding:0 6px 20px; }
+      .research-prism { max-width:182px; }
+      .research-missing,.research-ekalavya { max-width:155px; }
+      .research-floppy { max-width:150px; }
+    }
+    @media (prefers-reduced-motion:reduce) { .research-marks svg { transition:none; } }
+    @media print { .research a::after { content:none; } .research-marks svg { filter:grayscale(1); } .research-plate { break-inside:avoid; } }
+  </style>
+  <div class="research-label">Independent Research</div>
+  <p class="research-intro">I gave an AI months of my work. Then, on my own research draft, it put someone else's name. It had the information. It didn't know me. I call that the Rapport Problem.</p>
+  <p class="research-intro" style="margin-top:14px">Try it. Tell an AI everything about you, then ask it to sign your work.</p>
+  <div class="research-plate">
+    <div class="research-engraving">
+      <a href="https://github.com/neonix-dev">github.com/neonix-dev</a>
     </div>
-    <div style="position:relative; margin:26px 0 0; padding:44px 22px 26px; background:#FFFDF8; border:1px solid #33291A; border-radius:10px; box-shadow:inset 0 0 0 5px #FFFDF8, inset 0 0 0 6px #B9AC93">
-      <a href="https://github.com/neonix-dev" style="position:absolute; top:16px; right:22px; font-family:'JetBrains Mono', monospace; font-size:11.5px; letter-spacing:1.5px; color:#6B5D4F; text-decoration:none; border:0">github.com/neonix-dev</a>
-      <svg viewBox="0 0 600 440" style="display:block; width:100%; max-width:560px; height:auto; margin:0 auto" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Prism in the middle, The Missing Layer and Ekalavya Studio beside it, Floppy joined to both from below"><path d="M262 372 C150 372 95 320 95 236 M338 372 C450 372 505 320 505 236" fill="none" stroke="#33291A" stroke-width="1.6" stroke-linecap="round"/><path d="M89 248 L95 236 L101 248 M499 248 L505 236 L511 248" fill="none" stroke="#33291A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><a href="https://github.com/neonix-dev/themissinglayer" aria-label="The Missing Layer on GitHub"><image href="marks/the-missing-layer.svg" x="15" y="30" width="160" height="192"/></a><a href="https://github.com/neonix-dev/prism" aria-label="Prism on GitHub"><image href="marks/prism-mark.svg" x="200" y="20" width="200" height="200"/></a><a href="https://github.com/neonix-dev/ekalavya" aria-label="Ekalavya Studio on GitHub"><image href="marks/ekalavya.svg" x="425" y="30" width="160" height="192"/></a><a href="https://github.com/neonix-dev/floppy" aria-label="Floppy on GitHub"><image href="marks/floppy.svg" x="240" y="280" width="120" height="144"/></a></svg>
+    <div class="research-marks" role="group" aria-label="Research projects on GitHub">
+      <a class="research-prism" href="https://github.com/neonix-dev/prism" aria-label="Prism on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128.811 126.556" aria-hidden="true"><image href="marks/prism-mark.svg" width="128.811" height="126.556"/></svg></a>
+      <a class="research-missing" href="https://github.com/neonix-dev/themissinglayer" aria-label="The Missing Layer on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 153.928 173.136" aria-hidden="true"><image href="marks/the-missing-layer.svg" width="153.928" height="173.136"/></svg></a>
+      <a class="research-ekalavya" href="https://github.com/neonix-dev/ekalavya" aria-label="Ekalavya Studio on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 141.08 160.329" aria-hidden="true"><image href="marks/ekalavya.svg" width="141.08" height="160.329"/></svg></a>
+      <a class="research-floppy" href="https://github.com/neonix-dev/floppy" aria-label="Floppy on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.826 172.54" aria-hidden="true"><image href="marks/floppy.svg" width="127.826" height="172.54"/></svg></a>
     </div>
-  </section>
+  </div>
+  <p class="research-meta"><span>Personal work</span><span>Oct 2025 – present</span><span>Self-funded, full time</span><span>Published December 25, 2026</span></p>
+</section>
 
   <section data-screen-label="Full Record" style="max-width:680px; margin:0 auto 40px; padding-top:36px; border-top:1px solid #D4C9B8">
     <div style="font-family:'JetBrains Mono', monospace; font-size:12px; letter-spacing:2.5px; text-transform:uppercase; color:#A14E2E; margin-bottom:14px">Full Record</div>
